@@ -85,6 +85,8 @@ async function loadFonts() {
  */
 export function decorateDMImages(main) {
   main.querySelectorAll('a[href^="https://delivery-p"]').forEach((a) => {
+    // the dynamic-media-image block renders its own image and options
+    if (a.closest('.dynamic-media-image')) return;
     const url = new URL(a.href.split('?')[0]);
     if (url.hostname.endsWith('.adobeaemcloud.com')) {
       const blockBeingDecorated = whatBlockIsThis(a);

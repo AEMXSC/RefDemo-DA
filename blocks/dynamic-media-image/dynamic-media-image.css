@@ -1,0 +1,78 @@
+.dynamic-media-image {
+  max-width: 100%;
+}
+
+.dynamic-media-image picture,
+.dynamic-media-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* DM Playground: play icon at the top right that opens the image in Snapshot */
+.dynamic-media-image a.dm-info-icon {
+  all: unset;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  padding: 0 0 0 3px;
+  border: 2px solid rgb(255 255 255 / 80%);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 55%);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 40%);
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: visible;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.dynamic-media-image a.dm-info-icon:hover,
+.dynamic-media-image a.dm-info-icon:focus-visible {
+  border-color: #fff;
+  background: rgb(0 0 0 / 75%);
+}
+
+.dynamic-media-image a.dm-info-icon::before,
+.dynamic-media-image a.dm-info-icon::after {
+  content: none;
+  display: none;
+}
+
+.dynamic-media-image a.dm-info-icon svg {
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+}
+
+.dynamic-media-image a.dm-info-icon .dm-info-tooltip {
+  position: absolute;
+  top: 54px;
+  right: 0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: rgb(0 0 0 / 80%);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: nowrap;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+.dynamic-media-image a.dm-info-icon:hover .dm-info-tooltip,
+.dynamic-media-image a.dm-info-icon:focus-visible .dm-info-tooltip {
+  visibility: visible;
+  opacity: 1;
+}

@@ -50,7 +50,8 @@
         "text",
         "video",
         "dynamicmedia-template",
-        "teaser"
+        "teaser",
+        "dynamic-media-image"
       ]
     }
   ]
