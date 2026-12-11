@@ -1,22 +1,33 @@
-# Your Project's Title...
-Your project's description...
+# RefDemo 2.0 - Document Authoring
+
+This repository is the Document Authoring (DA) reference demo framework for
+Adobe Experience Manager Edge Delivery Services. It combines the AEM
+boilerplate structure with DA-specific blocks and tools for testing and
+demonstrating authoring workflows.
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+
+- Preview: https://main--refdemo-da--aemxsc.aem.page/
+- Live: https://main--refdemo-da--aemxsc.aem.live/
+- Repository: https://github.com/AEMXSC/RefDemo-DA
+
+Feature branch URLs use `https://<branch>--refdemo-da--aemxsc.aem.page/`
+and `https://<branch>--refdemo-da--aemxsc.aem.live/`.
 
 ## Documentation
 
-Before using the aem-boilerplate, we recommand you to go through the documentation on https://www.aem.live/docs/ and more specifically:
+Review the Edge Delivery Services documentation before changing the project:
+
 1. [Developer Tutorial](https://www.aem.live/developer/tutorial)
-2. [The Anatomy of a Project](https://www.aem.live/developer/anatomy-of-a-project)
-3. [Web Performance](https://www.aem.live/developer/keeping-it-100)
-4. [Markup, Sections, Blocks, and Auto Blocking](https://www.aem.live/developer/markup-sections-blocks)
+1. [The Anatomy of a Project](https://www.aem.live/docs/anatomy-of-a-project)
+1. [Web Performance](https://www.aem.live/docs/keeping-it-100)
+1. [Markup, Sections, Blocks, and Auto Blocking](https://www.aem.live/developer/markup-sections-blocks)
+1. [Document Authoring](https://da.live/docs/)
 
 ## Installation
 
 ```sh
-npm i
+npm install
 ```
 
 ## Linting
@@ -25,13 +36,30 @@ npm i
 npm run lint
 ```
 
+Fix JavaScript and CSS lint issues automatically where possible:
+
+```sh
+npm run lint:fix
+```
+
 ## Local development
 
-1. Create a new repository based on the `aem-boilerplate` template
-1. Add the [AEM Code Sync GitHub App](https://github.com/apps/aem-code-sync) to the repository
-1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
-1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
-1. Open the `{repo}` directory in your favorite IDE and start coding :)
+1. Install the [AEM CLI](https://github.com/adobe/aem-cli):
+
+   ```sh
+   npm install -g @adobe/aem-cli
+   ```
+
+1. Start the local development server:
+
+   ```sh
+   npx -y @adobe/aem-cli up --no-open --forward-browser-logs
+   ```
+
+1. Open `http://localhost:3000`.
+
+The server serves code from the local working tree and content that has been
+previewed in DA. Local file changes are available immediately.
 
 ## Header and footer in DA Layout
 
