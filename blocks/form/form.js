@@ -510,7 +510,12 @@ export default async function decorate(block) {
     if (source === 'aem' && formDef.properties) {
       form.dataset.formpath = formDef.properties['fd:path'];
     }
+    const parent = container.closest('p');
+    if (parent) {
+      parent.replaceWith(form);
+    } else {
     container.replaceWith(form);
+    };
 
     if (block.classList.contains('asset-delivery')) {
       console.log('Asset delivery block detected, setting up asset download functionality');
