@@ -8,7 +8,7 @@ import { fetchPlaceholders } from '../../scripts/aem.js';
 // ============================================
 
 async function getFormsIndexUrl() {
-  const placeholders = await fetchPlaceholders();
+  const placeholders = await fetchPlaceholders('/config');
 
   const formsIndexUrl = placeholders['formsindexurl'];
 
