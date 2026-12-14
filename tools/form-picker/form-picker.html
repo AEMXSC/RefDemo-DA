@@ -5,23 +5,40 @@
   <title>Form Picker</title>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <link rel="icon" href="data:,">
-  <!-- Adobe Clean Font (Spectrum) -->
   <link rel="stylesheet" href="https://use.typekit.net/uma8ayv.css">
   <link rel="stylesheet" href="form-picker.css">
 </head>
 <body>
   <div class="form-picker-wrapper">
+
+    <div class="panel-header">
+      <h2>Forms</h2>
+
+      
+<button
+  class="form-btn"
+  type="button"
+  title="Refresh forms"
+  aria-label="Refresh forms list">
+</button>
+
+    </div>
+
     <form class="form-picker-form">
       <div class="search-container">
-        <input type="text"
-               class="form-search"
-               placeholder="Search forms by name..."
-               role="searchbox"
-               aria-label="Search forms">
+        <input
+          type="text"
+          class="form-search"
+          placeholder="Search forms by name"
+          role="searchbox"
+          aria-label="Search forms">
       </div>
 
       <ul class="forms-list">
-        <div class="loading-state">Loading forms...</div>
+        <li class="loading-state">
+          <div class="loading-spinner"></div>
+          <span>Loading forms...</span>
+        </li>
       </ul>
     </form>
 
@@ -29,17 +46,8 @@
       <div class="message-wrapper hidden">
         <div class="feedback-message"></div>
       </div>
-
-      <div class="button-group">
-        <button class="form-btn"
-                type="button"
-                title="Refresh the Forms List"
-                role="button"
-                aria-label="Refresh forms list">
-          Refresh
-        </button>
-      </div>
     </div>
+
   </div>
 
   <script type="module" src="form-picker.js"></script>
