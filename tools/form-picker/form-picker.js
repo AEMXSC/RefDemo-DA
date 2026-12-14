@@ -41,21 +41,22 @@ const CONFIG = {
 
 // Spectrum Workflow Icons (inline SVG)
 const ICONS = {
-  search: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="currentColor">
-    <path d="M17.675 16.325l-4.1-4.1A7.018 7.018 0 0014.5 7.5a7 7 0 10-7 7 7.018 7.018 0 004.725-.925l4.1 4.1a1 1 0 001.35-1.35zM2.5 7.5a5 5 0 115 5 5.006 5.006 0 01-5-5z"/>
+  search: `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" focusable="false" aria-hidden="true" role="img" class="  ZuUmpre13 FuUmpre13 _va13 I67logd13">
+  <path fill="var(--iconPrimary, light-dark(rgb(41, 41, 41), rgb(219, 219, 219)))" d="m18.53 17.47-5.083-5.084C14.417 11.186 15 9.66 15 8c0-3.86-3.14-7-7-7S1 4.14 1 8s3.14 7 7 7c1.66 0 3.185-.584 4.386-1.553l5.084 5.083c.146.147.338.22.53.22s.384-.073.53-.22c.293-.293.293-.767 0-1.06M8 13.5c-3.032 0-5.5-2.468-5.5-5.5S4.968 2.5 8 2.5s5.5 2.468 5.5 5.5-2.468 5.5-5.5 5.5">
+  </path>
   </svg>`,
   form: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="currentColor">
-    <path d="M16 2H2a1 1 0 00-1 1v12a1 1 0 001 1h14a1 1 0 001-1V3a1 1 0 00-1-1zm-1 12H3V4h12z"/>
-    <rect x="4.5" y="5.5" width="5" height="1.5" rx=".5"/>
-    <rect x="4.5" y="8.25" width="9" height="1.5" rx=".5"/>
-    <rect x="4.5" y="11" width="9" height="1.5" rx=".5"/>
+    <path d="M14.5 1h-11A2.5 2.5 0 001 3.5v11A2.5 2.5 0 003.5 17h11a2.5 2.5 0 002.5-2.5v-11A2.5 2.5 0 0014.5 1zm1 13.5a1 1 0 01-1 1h-11a1 1 0 01-1-1v-11a1 1 0 011-1h11a1 1 0 011 1z"/>
+    <rect x="4.5" y="4.5" width="9" height="2" rx=".75"/>
+    <rect x="4.5" y="8" width="9" height="2" rx=".75"/>
+    <rect x="4.5" y="11.5" width="4" height="2" rx=".75"/>
   </svg>`,
   openIn: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="currentColor">
     <path d="M16.5 1h-6a.5.5 0 000 1h4.793L8.146 9.146a.5.5 0 00.708.708L16 2.707V7.5a.5.5 0 001 0v-6a.5.5 0 00-.5-.5z"/>
     <path d="M14 10.5v4a1.5 1.5 0 01-1.5 1.5h-9A1.5 1.5 0 012 14.5v-9A1.5 1.5 0 013.5 4h4a.5.5 0 000-1h-4A2.5 2.5 0 001 5.5v9A2.5 2.5 0 003.5 17h9a2.5 2.5 0 002.5-2.5v-4a.5.5 0 00-1 0z"/>
   </svg>`,
   refresh: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="currentColor">
-    <path d="M16.5 9A7.5 7.5 0 119 1.5V.25a.25.25 0 01.403-.197l2.5 2a.25.25 0 010 .394l-2.5 2A.25.25 0 019 4.25V3a6 6 0 106 6 .75.75 0 011.5 0z"/>
+    <path d="M16.5 9A7.5 7.5 0 119 1.5V.25a.25.25 0 01.403-.197l2.5 2a.25.25 0 010 .394l-2.5 2A.25.25 0 019 4.25V3a6 6 0 106 6 .75.75 0 011.5 0z"></path>
   </svg>`,
   alertCircle: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" fill="currentColor">
     <path d="M9 1a8 8 0 108 8 8 8 0 00-8-8zm0 14.5a6.5 6.5 0 116.5-6.5A6.508 6.508 0 019 15.5z"/>
